@@ -354,3 +354,161 @@
 .item80{
     grid-row: span 1;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container6{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(11, 1fr);
+    gap: 8px;
+    padding: 16px;
+    height: 94vh;
+    background-color: white;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+.item81,
+.item82{
+    background-color: #F5A623;
+    color: white;
+    font-size: 16px;
+}
+.item83,
+.item84{
+    background-color: #F6AE28;
+    color: white;
+    font-size: 16px;
+}
+.item85,
+.item86{
+    background-color: #F6B52E;
+    color: white;
+    font-size: 16px;
+}
+.item87,
+.item88{
+    background-color: #F6BC34;
+    color: white;
+    font-size: 16px;
+}
+.item89,
+.item90{
+    background-color: #F7C33B;
+    color: white;
+    font-size: 16px;
+}
+.item91,
+.item92{
+    background-color: #F7C942;
+    color: white;
+    font-size: 16px;
+}
+.item93,
+.item94{
+    background-color: #F7CF4A;
+    color: white;
+    font-size: 16px;
+}
+.item95,
+.item96{
+    background-color: #F7D453;
+    color: white;
+    font-size: 16px;
+}
+.item97,
+.item98{
+    background-color: #F7D95C;
+    color: white;
+    font-size: 16px;
+}
+.item99,
+.item100{
+    background-color: #F7DF65;
+    color: white;
+    font-size: 16px;
+}
+.item101,
+.item102{
+    background-color: #F7E46E;
+    color: white;
+    font-size: 16px;
+}
+.item81{
+    grid-column: span 1;
+}
+.item82{
+    grid-column: span 11;
+}
+.item83{
+    grid-column: span 2;
+}
+.item84{
+    grid-column: span 10;
+}
+.item85{
+    grid-column: span 3;
+}
+.item86{
+    grid-column: span 9;
+}
+.item87{
+    grid-column: span 4;
+}
+.item88{
+    grid-column: span 8;
+}
+.item89{
+    grid-column: span 5;
+}
+.item90{
+    grid-column: span 7;
+}
+.item91{
+    grid-column: span 6;
+}
+.item92{
+    grid-column: span 6;
+}
+.item93{
+    grid-column: span 7;
+}
+.item94{
+    grid-column: span 5;
+}
+.item95{
+    grid-column: span 8;
+}
+.item96{
+    grid-column: span 4;
+}
+.item97{
+    grid-column: span 9;
+}
+.item98{
+    grid-column: span 3;
+}
+.item99{
+    grid-column: span 10;
+}
+.item100{
+    grid-column: span 2;
+}
+.item101{
+    grid-column: span 11;
+}
+.item102{
+    grid-column: span 1;
+}
