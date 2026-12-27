@@ -183,3 +183,77 @@
     grid-column: 1 / 4;
     grid-row: 4 / 5;
 }
+
+
+
+
+
+
+
+
+
+
+
+.container4{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 10px;
+    padding: 16px;
+    height: 94vh;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+}
+.item25{
+    background-color: #EE7627;
+    color: white;
+    grid-column: span 12;
+}
+.item26,
+.item27{
+    background-color: #F58D25;
+    color: white;
+    grid-column: span 6;
+}
+.item28,
+.item29,
+.item30{
+    background-color: #F7A124;
+    color: white;
+    grid-column: span 4;
+}
+.item31,
+.item32,
+.item33,
+.item34{
+    background-color: #F6B623;
+    color: white;
+    grid-column: span 3;
+}
+.item35,
+.item36,
+.item37,
+.item38,
+.item39,
+.item40{
+    background-color: #F4C524;
+    color: white;
+    grid-column: span 2;
+}
+.item41,
+.item42,
+.item43,
+.item44,
+.item45,
+.item46,
+.item47,
+.item48,
+.item49,
+.item50,
+.item51,
+.item52{
+    background-color: #F1D029;
+    color: white;
+    grid-column: span 1;
+}
